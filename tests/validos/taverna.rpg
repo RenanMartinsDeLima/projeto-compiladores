@@ -1,0 +1,18 @@
+// entrada de dados: textos devem ser digitados entre aspas
+string nome;
+int ouro;
+
+narrar "Qual o seu nome? (entre aspas)";
+perguntar nome;
+narrar "Quantas moedas de ouro?";
+perguntar ouro;
+
+se (ouro >= 10) {
+    narrar "Bem-vindo, " + nome + "! Sirva-se.";
+    ouro = ouro - 10;
+} senao se (ouro > 0) {
+    narrar "So da para um copo d'agua.";
+} senao {
+    narrar "Fora daqui!";
+}
+narrar "Ouro restante: ", ouro;

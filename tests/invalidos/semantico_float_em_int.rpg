@@ -1,0 +1,2 @@
+int vida = 10;
+vida = 2.5;

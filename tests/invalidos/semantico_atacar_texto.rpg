@@ -1,0 +1,2 @@
+string nome = "orc";
+atacar nome, 5;

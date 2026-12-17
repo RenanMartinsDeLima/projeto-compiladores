@@ -1,0 +1,18 @@
+int a = 7;
+float b = 2;          // int promovido para float
+narrar "7 / 2 = ", a / 2;
+narrar "7 % 2 = ", a % 2;
+narrar "7 / 2.0 = ", a / b;
+narrar "precedencia: ", 2 + 3 * 4, " e ", -(2 + 3) * 4;
+
+{
+    string a = "sombra";
+    narrar "dentro do bloco: ", a;
+}
+narrar "fora do bloco: ", a;
+
+float chefe = 10.5;
+atacar chefe, 20;
+se (nao (chefe > 0) ou a == 0) {
+    narrar "ok";
+}

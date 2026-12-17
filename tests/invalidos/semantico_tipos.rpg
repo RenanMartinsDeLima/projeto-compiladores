@@ -1,0 +1,2 @@
+string nome = "orc";
+int x = nome + 1;

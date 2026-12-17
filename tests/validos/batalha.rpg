@@ -1,0 +1,23 @@
+// combate por turnos
+string heroi = "Aragorn";
+int vida_heroi = 30;
+int vida_orc = 25;
+int turno = 1;
+
+narrar "Um orc apareceu diante de " + heroi + "!";
+
+enquanto (vida_heroi > 0 e vida_orc > 0) {
+    narrar "--- Turno ", turno, " ---";
+    atacar vida_orc, 9;
+    se (vida_orc > 0) {
+        atacar vida_heroi, 4 + turno;
+    }
+    turno = turno + 1;
+}
+
+se (vida_heroi > 0) {
+    curar vida_heroi, 10;
+    narrar heroi, " venceu!";
+} senao {
+    narrar "Fim de jogo.";
+}

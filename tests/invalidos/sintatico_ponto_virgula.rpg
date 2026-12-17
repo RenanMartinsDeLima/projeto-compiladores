@@ -1,0 +1,2 @@
+int vida = 10
+narrar vida;

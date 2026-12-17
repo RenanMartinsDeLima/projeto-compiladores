@@ -1,0 +1,4 @@
+{
+    int ouro = 5;
+}
+narrar ouro;

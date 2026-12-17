@@ -8,8 +8,8 @@ gera código para a P-Code Machine (`pcode.jar`).
 Windows (PowerShell). As aspas nos argumentos do `pcode.jar` são necessárias:
 
 ```powershell
-.\mvnw.cmd clean package
-java -jar target\compiler.jar -i tests\validos\batalha.rpg -o out.pcode
+.\mvnw.cmd clean package && 
+java -jar target\compiler.jar -i tests\validos\batalha.rpg -o out.pcode && 
 java -jar pcode.jar "-Input=out.pcode" "-Debug=false"
 ```
 

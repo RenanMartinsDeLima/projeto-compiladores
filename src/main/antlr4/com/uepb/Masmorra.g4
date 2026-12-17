@@ -26,18 +26,18 @@ atacar      : 'atacar' ID ',' expr ';' ;
 curar       : 'curar' ID ',' expr ';' ;
 perguntar   : 'perguntar' ID ';' ;
 
-expr        : '(' expr ')'                              
-            | op=('-' | 'nao') expr                     
-            | expr op=('*' | '/' | '%') expr            
-            | expr op=('+' | '-') expr                  
-            | expr op=('<' | '<=' | '>' | '>=') expr    
-            | expr op=('==' | '!=') expr                
-            | expr op='e' expr                          
-            | expr op='ou' expr                         
-            | INT                                       
-            | FLOAT                                     
-            | STRING                                    
-            | ID                                        
+expr        : '(' expr ')'                              # Parenteses
+            | op=('-' | 'nao') expr                     # Unario
+            | expr op=('*' | '/' | '%') expr            # Binaria
+            | expr op=('+' | '-') expr                  # Binaria
+            | expr op=('<' | '<=' | '>' | '>=') expr    # Binaria
+            | expr op=('==' | '!=') expr                # Binaria
+            | expr op='e' expr                          # Binaria
+            | expr op='ou' expr                         # Binaria
+            | INT                                       # Inteiro
+            | FLOAT                                     # Decimal
+            | STRING                                    # Texto
+            | ID                                        # Variavel
             ;
 
 INT         : [0-9]+ ;
